@@ -6,11 +6,12 @@ FieldWise is an educational full-stack crop-yield forecasting demo. Its static f
 
 ## Live links
 
+- **Frontend:** [fieldwise-frontend.vercel.app](https://fieldwise-frontend.vercel.app)
 - **GitHub repository:** [mayanktaywade/FieldWise](https://github.com/mayanktaywade/FieldWise)
 - **Render API:** [fieldwise-uyv5.onrender.com](https://fieldwise-uyv5.onrender.com)
 - **API health:** [ /api/health](https://fieldwise-uyv5.onrender.com/api/health)
 - **Interactive API docs:** [ /docs](https://fieldwise-uyv5.onrender.com/docs)
-- **Frontend:** [fieldwise-frontend.vercel.app](https://fieldwise-frontend.vercel.app)
+
 
 The API root (`/`) does not serve a homepage; a `{"detail":"Not Found"}` response there is expected. Use the endpoints above.
 
